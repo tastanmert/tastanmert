@@ -1,23 +1,12 @@
-<a href="https://www.merttastan.com"><img src="assets/workspace.svg" width="960" alt="An animated pixel-art workspace with a night window, desk lamp, plant and steaming coffee."></a>
+<p><a href="https://github.com/tastanmert/UsageBar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/street/usagebar-dark.svg"><img src="assets/street/usagebar-light.svg" width="25%" align="top" alt="UsageBar: a meter house with two usage bars on the roof"></picture></a><a href="https://github.com/tastanmert/stopover"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/street/stopover-dark.svg"><img src="assets/street/stopover-light.svg" width="25%" align="top" alt="Stopover: a small yellow station with luggage lockers by the door"></picture></a><a href="https://github.com/tastanmert/awake-anyway"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/street/awake-anyway-dark.svg"><img src="assets/street/awake-anyway-light.svg" width="25%" align="top" alt="Awake Anyway: an all-night coffee shop with a giant paper cup on the roof"></picture></a><a href="https://apps.apple.com/app/id6834469160"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/street/wobbo-dark.svg"><img src="assets/street/wobbo-light.svg" width="25%" align="top" alt="Wobbo: a green depot with files on a floating shelf"></picture></a><a href="https://github.com/tastanmert?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/street/street-upper-dark.svg"><img src="assets/street/street-upper-light.svg" width="100%" align="top" alt="A cyclist on the upper street"></picture></a><a href="https://apps.apple.com/app/id6813392305"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/street/picdecide-dark.svg"><img src="assets/street/picdecide-light.svg" width="25%" align="top" alt="PicDecide: a photo studio shaped like a camera"></picture></a><a href="https://apps.apple.com/app/id6761612532"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/street/macouple-dark.svg"><img src="assets/street/macouple-light.svg" width="25%" align="top" alt="MaCouple: two joined houses with a table for two"></picture></a><a href="https://rezervs.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/street/rezervs-dark.svg"><img src="assets/street/rezervs-light.svg" width="25%" align="top" alt="Rezervs: a salon with a booking calendar on the front"></picture></a><a href="https://sweepwell.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/street/tidyhog-dark.svg"><img src="assets/street/tidyhog-light.svg" width="25%" align="top" alt="Tidyhog: a cottage with a spiny roof and a hedgehog sweeping the doorstep"></picture></a><a href="https://github.com/tastanmert?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/street/street-lower-dark.svg"><img src="assets/street/street-lower-light.svg" width="100%" align="top" alt="The lower street"></picture></a></p>
 
-<br>
-
-<p>
-<a href="https://github.com/tastanmert/UsageBar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/usagebar-dark.svg"><img src="assets/cards/usagebar-light.svg" width="49%" alt="UsageBar"></picture></a>
-<a href="https://github.com/tastanmert/stopover"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/stopover-dark.svg"><img src="assets/cards/stopover-light.svg" width="49%" alt="Stopover"></picture></a>
-</p>
-<p>
-<a href="https://apps.apple.com/app/id6834469160"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/wobbo-dark.svg"><img src="assets/cards/wobbo-light.svg" width="49%" alt="Wobbo"></picture></a>
-<a href="https://apps.apple.com/app/id6813392305"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/picdecide-dark.svg"><img src="assets/cards/picdecide-light.svg" width="49%" alt="PicDecide"></picture></a>
-</p>
-<p>
-<a href="https://apps.apple.com/app/id6761612532"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/macouple-dark.svg"><img src="assets/cards/macouple-light.svg" width="49%" alt="MaCouple"></picture></a>
-<a href="https://rezervs.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/rezervs-dark.svg"><img src="assets/cards/rezervs-light.svg" width="49%" alt="Rezervs"></picture></a>
-</p>
-<p>
-<a href="https://sweepwell.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/sweepwell-dark.svg"><img src="assets/cards/sweepwell-light.svg" width="49%" alt="Sweepwell"></picture></a>
-</p>
-
-<br>
-
-**More beyond GitHub**: apps, experiments and the rest at [merttastan.com ↗](https://www.merttastan.com).
+<table>
+<tr><td width="130"><a href="https://github.com/tastanmert/UsageBar"><strong>UsageBar</strong></a></td><td width="680">Claude and Codex limits for every account, in your menu bar.</td></tr>
+<tr><td width="130"><a href="https://github.com/tastanmert/stopover"><strong>Stopover</strong></a></td><td width="680">Saves a searchable snapshot before Claude Code compacts.</td></tr>
+<tr><td width="130"><a href="https://github.com/tastanmert/awake-anyway"><strong>Awake Anyway</strong></a></td><td width="680">Close the lid. Your Mac stays awake anyway.</td></tr>
+<tr><td width="130"><a href="https://apps.apple.com/app/id6834469160"><strong>Wobbo</strong></a></td><td width="680">A floating shelf for your files. Drag in, switch apps, drop.</td></tr>
+<tr><td width="130"><a href="https://apps.apple.com/app/id6813392305"><strong>PicDecide</strong></a></td><td width="680">Private photo cleanup. Review everything before you delete.</td></tr>
+<tr><td width="130"><a href="https://apps.apple.com/app/id6761612532"><strong>MaCouple</strong></a></td><td width="680">Question games for two. Compare answers, keep the memories.</td></tr>
+<tr><td width="130"><a href="https://rezervs.com"><strong>Rezervs</strong></a></td><td width="680">Online booking, staff and customer records for salons.</td></tr>
+<tr><td width="130"><a href="https://sweepwell.netlify.app"><strong>Tidyhog</strong></a></td><td width="680">A Mac cleaner that shows what it found, then moves it to the Trash.<br>Coming to the Mac App Store.</td></tr>
+</table>
