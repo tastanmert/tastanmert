@@ -600,9 +600,12 @@ def build(root: Path = DEFAULT_ROOT) -> int:
         n = f"{i + 1:02d}-{item.slug}"
         alt = esc(f"{item.name}: {item.text} {item.label}.")
         href = esc(item.url)
+        # Keep "scheme:dark" without a space on the phone source. For visitors with a fixed
+        # GitHub theme, github.com rewrites any media containing "prefers-color-scheme: dark"
+        # and drops the width condition, which puts phone images on desktop.
         rows.append(
             f'<a href="{href}"><picture>'
-            f'<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/products/{n}-m-dark.svg">'
+            f'<source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="assets/products/{n}-m-dark.svg">'
             f'<source media="(max-width: 600px)" srcset="assets/products/{n}-m-light.svg">'
             f'<source media="(prefers-color-scheme: dark)" srcset="assets/products/{n}-d-dark.svg">'
             f'<img src="assets/products/{n}-d-light.svg" width="100%" align="top" alt="{alt}">'

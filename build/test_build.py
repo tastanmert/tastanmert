@@ -216,6 +216,8 @@ class BuildTests(unittest.TestCase):
         )
         self.assertTrue((self.root / "assets" / "products" / "keep.txt").is_file())
         readme = (self.root / "README.md").read_text(encoding="utf-8")
+        # github.com rewrites the spaced form and loses the width condition
+        self.assertNotIn("(max-width: 600px) and (prefers-color-scheme: dark)", readme)
         self.assertTrue(readme.startswith("<!-- header before -->\n<!-- products:start -->\n<p>"))
         self.assertTrue(readme.endswith("</p>\n<!-- products:end -->\n<!-- footer after -->\n"))
 
